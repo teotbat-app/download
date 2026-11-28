@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.68.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.69.zip",
   "ota": {
-    "code": 468,
-    "version": "4.68",
+    "code": 469,
+    "version": "4.69",
     "min_app": 106,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-468.zip",
-    "sha256": "09cfe2c2aa2cdbe7a48b43e73c80ba9b98ad88645b1ac514150261fb7240e797",
-    "sig": "fc0dde6b91d682e6e5a8812d440f4fcfd6a02577135eeec614e9fb91d6b35869a8ed13554eb9c97fe97e82e3bd3c545273b802abef7cd275f4e2893c73568404",
-    "note": "퀴즈의 '한 문제 더 풀기' 단추가 눈에 잘 띄게 바뀌었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-469.zip",
+    "sha256": "84c6f12ac86201ff05eabba100f918ca9e2862e2b6ca7561ef52210bbc862809",
+    "sig": "90f8f52e454e071846ea56105b0e932983dff95047edf3cf80d8eba072e1f9d74eb96c88caac0abfca153442ec20f2d32c959b10cd6767d1f5684d524497510d",
+    "note": "더보기에 바로가기 단추가 생겼어요"
   },
   "support": {
     "toss": "",
@@ -83,6 +83,14 @@
     "notice": "",
     "require": false,
     "contact": "https://open.kakao.com/o/srbj9ZWi",
-    "contact_label": "운영자 1:1 오픈채팅 열기"
+    "contact_label": "운영자 1:1 오픈채팅 열기",
+    "links": [
+      {
+        "url": "https://www.youtube.com/@karrlseo",
+        "label": "담쌤 유튜브 채널",
+        "sub": "담쌤이 올리신 영상을 보러 가요",
+        "icon": "📺"
+      }
+    ]
   }
 }
