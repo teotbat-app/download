@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.67.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.68.zip",
   "ota": {
-    "code": 467,
-    "version": "4.67",
+    "code": 468,
+    "version": "4.68",
     "min_app": 106,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-467.zip",
-    "sha256": "9454ef5bb45058879732d0b9c6a1e846682fc237c897dc7567de196b6a92002e",
-    "sig": "8a031a8d089d7286447b47bef81be5b0175b155fd32df5819566f33141740b39a7fd01a84cf9b5b36572302cfbd2534d6152bdc49474eddec5e46f989475b80e",
-    "note": "퀴즈 문제가 764개로 늘었고, 포인트로 하루 10문제까지 풀 수 있어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-468.zip",
+    "sha256": "09cfe2c2aa2cdbe7a48b43e73c80ba9b98ad88645b1ac514150261fb7240e797",
+    "sig": "fc0dde6b91d682e6e5a8812d440f4fcfd6a02577135eeec614e9fb91d6b35869a8ed13554eb9c97fe97e82e3bd3c545273b802abef7cd275f4e2893c73568404",
+    "note": "퀴즈의 '한 문제 더 풀기' 단추가 눈에 잘 띄게 바뀌었어요"
   },
   "support": {
     "toss": "",
