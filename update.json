@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.69.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.70.zip",
   "ota": {
-    "code": 469,
-    "version": "4.69",
+    "code": 470,
+    "version": "4.70",
     "min_app": 106,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-469.zip",
-    "sha256": "84c6f12ac86201ff05eabba100f918ca9e2862e2b6ca7561ef52210bbc862809",
-    "sig": "90f8f52e454e071846ea56105b0e932983dff95047edf3cf80d8eba072e1f9d74eb96c88caac0abfca153442ec20f2d32c959b10cd6767d1f5684d524497510d",
-    "note": "더보기에 바로가기 단추가 생겼어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-470.zip",
+    "sha256": "ad5f8952f20a300bb04c67c70ea5ed888314acbcbca777eb43c296baabaace7c",
+    "sig": "169818f3f90fb11c0be3204a79e434aec81e49196e52199bad718f0fbbaf679e2622ac08f3d39f8114bab3cd78bed7b04681f165a9d0df7e0116936db6816504",
+    "note": "안정성을 다듬었어요"
   },
   "support": {
     "toss": "",
@@ -91,6 +91,14 @@
         "sub": "담쌤이 올리신 영상을 보러 가요",
         "icon": "📺"
       }
-    ]
+    ],
+    "yt": {
+      "handle": "karrlseo",
+      "open": false,
+      "devices": [
+        "0E902BD3B4F8EF2E2E6B"
+      ],
+      "title": "새 영상"
+    }
   }
 }
