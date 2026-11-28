@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.66.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.67.zip",
   "ota": {
-    "code": 466,
-    "version": "4.66",
+    "code": 467,
+    "version": "4.67",
     "min_app": 106,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-466.zip",
-    "sha256": "25341bcf4667d449fdff071279019a7965447fcb60e9abf2e10e3a37dcd50b94",
-    "sig": "b2b55dc314a84025c07924373f5d9cc79d92e1611fd3349c708410cb7747138ea9928cc7e41c3067fc155196e4c5d483f1f4a0c7a23e9a8b51e2419c21ca3406",
-    "note": "안정성을 다듬었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-467.zip",
+    "sha256": "9454ef5bb45058879732d0b9c6a1e846682fc237c897dc7567de196b6a92002e",
+    "sig": "8a031a8d089d7286447b47bef81be5b0175b155fd32df5819566f33141740b39a7fd01a84cf9b5b36572302cfbd2534d6152bdc49474eddec5e46f989475b80e",
+    "note": "퀴즈 문제가 764개로 늘었고, 포인트로 하루 10문제까지 풀 수 있어요"
   },
   "support": {
     "toss": "",
