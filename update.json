@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.70.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.71.zip",
   "ota": {
-    "code": 470,
-    "version": "4.70",
+    "code": 471,
+    "version": "4.71",
     "min_app": 106,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-470.zip",
-    "sha256": "ad5f8952f20a300bb04c67c70ea5ed888314acbcbca777eb43c296baabaace7c",
-    "sig": "169818f3f90fb11c0be3204a79e434aec81e49196e52199bad718f0fbbaf679e2622ac08f3d39f8114bab3cd78bed7b04681f165a9d0df7e0116936db6816504",
-    "note": "안정성을 다듬었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-471.zip",
+    "sha256": "5cac3b973386bbb420c23f04efffe47b312fa6eaebee232d128fd1e91b5bdb57",
+    "sig": "3f79600aa7cbeb6358efc78ee76c321a40776a554c4072af251fd085bdaa36d484310afd0606b53d8e27a41e311c5f422eb44b130fb5b8cbd3e0111a82c0350c",
+    "note": "요즘 바뀐 것들을 새 소식 창에 모았어요"
   },
   "support": {
     "toss": "",
