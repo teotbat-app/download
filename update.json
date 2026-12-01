@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.72.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.73.zip",
   "ota": {
-    "code": 472,
-    "version": "4.72",
+    "code": 473,
+    "version": "4.73",
     "min_app": 106,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-472.zip",
-    "sha256": "90737dcb29932c9fca03a1a8d638ca765b4944848ae0e203220b0d155fc33278",
-    "sig": "14e018a640c87ed26ba4ba7d66f5161ef9dd9e48e90624a2a78fe8e7fdade6c5a07e1fc25b7eba5bd9dadeb168da35f457dea566c17e8a85cf696a003b047d0e",
-    "note": "안정성을 다듬었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-473.zip",
+    "sha256": "7cfd9b8e43244980d5f68ff3766d838bd41f62d5d051c3c817e0974991ddbd16",
+    "sig": "feacd5370a9da97831091b66693160480edf16c1328186582fbedcecb40f4a5c0528cf15d6ae392fabf9f406bd690305fc1ab6e0dfd4b4d5edb6ed81cbc0060a",
+    "note": "담쌤 새 영상 AI 요약이 모두에게 열렸어요"
   },
   "support": {
     "toss": "",
@@ -94,7 +94,7 @@
     ],
     "yt": {
       "handle": "karrlseo",
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
       ],
