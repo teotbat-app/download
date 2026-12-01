@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.73.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.74.zip",
   "ota": {
-    "code": 473,
-    "version": "4.73",
+    "code": 474,
+    "version": "4.74",
     "min_app": 106,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-473.zip",
-    "sha256": "7cfd9b8e43244980d5f68ff3766d838bd41f62d5d051c3c817e0974991ddbd16",
-    "sig": "feacd5370a9da97831091b66693160480edf16c1328186582fbedcecb40f4a5c0528cf15d6ae392fabf9f406bd690305fc1ab6e0dfd4b4d5edb6ed81cbc0060a",
-    "note": "담쌤 새 영상 AI 요약이 모두에게 열렸어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-474.zip",
+    "sha256": "c8f610d51821a5b662bd50e051cb198d26fc9edafd23fd0328c26f205e208801",
+    "sig": "3d4af4bdedce107c73b5db3676af5374fd25ce365377ff972b31c278f1bdc87dc5062ad1a2c1a668b312da6f02d2e346d2f7ee7eb96f89ebdb54e0df83b2a60a",
+    "note": "게시판 새 기능과 담쌤 강의 바로가기 안내가 생겼어요"
   },
   "support": {
     "toss": "",
