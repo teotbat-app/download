@@ -8,13 +8,13 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.78.zip",
   "ota": {
-    "code": 480,
+    "code": 481,
     "version": "4.78",
     "min_app": 106,
     "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-480.zip",
-    "sha256": "ec7cdadf3f3253854f1da2c1a9bbc4b11a6e28cfb87bfafa2f63935de4618b8e",
-    "sig": "a6ea430c85d60f887251b1621b474daa29a33425ab0317da977d53b812640cae86153bee0ba886ee4ab065b19f8704f2d21093f81e0ef86c2c1aebb779e1840c",
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-481.zip",
+    "sha256": "937c0b184a5b49e8111ae7fb0b3d7ec87a1456fffe564f8e693bee00625e79fd",
+    "sig": "6ef69eac0a450473560cae0951a58458806360290ff32545c63180c4cdf915d98a20629f3d229f98cacf8d36cd4faa67a29c51edda4baf613a6f891eb6e50d09",
     "note": ""
   },
   "support": {
@@ -102,6 +102,12 @@
       "title": "새 영상"
     },
     "rebal": {
+      "open": false,
+      "devices": [
+        "0E902BD3B4F8EF2E2E6B"
+      ]
+    },
+    "accmove": {
       "open": false,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
