@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.97.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.00.zip",
   "ota": {
-    "code": 499,
-    "version": "4.97",
+    "code": 500,
+    "version": "5.00",
     "min_app": 106,
-    "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-499.zip",
-    "sha256": "04c0a22082e1160343c509ef89ba5c12043e54767e62e15286819b76ef202cc5",
-    "sig": "e72f95212afcef24f4b6874c3a2325ac55ae9ad18c6ee507d138122fc8b907209e1cb29ed0ae1cbf19843941fa935be8975c77222663c8241e4450d886ab5a01",
-    "note": ""
+    "quiet": false,
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-500.zip",
+    "sha256": "5470a1bab270eebf35b744d6e3c70728298906c9e4d0435184b2059c204357ff",
+    "sig": "990fc121922dd086a1c7649bfabd69a70c64ae084a789c544f1c5f2bb7469f80c23ea8e8a6f0769ea6379d43c8eec1b5d62efcbffce7bc88014b25b0d5df9d06",
+    "note": "게시판 이름·퀀트 탭·인터넷 끊김 안내를 다듬었어요"
   },
   "support": {
     "toss": "",
