@@ -8,14 +8,14 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.00.zip",
   "ota": {
-    "code": 500,
+    "code": 501,
     "version": "5.00",
     "min_app": 106,
-    "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-500.zip",
-    "sha256": "143853b7c8ab507204df0941dbe85f39aa72009831e722776e7b76df9e362b77",
-    "sig": "939961042f691779f4eae99af820e1968b904497ac30a272af42ca2483cf3a8b83202d78fba0f89739c427b6659ae64efef0dba8289f060a599e80fc0920ba09",
-    "note": "게시판 이름·퀀트 탭·인터넷 끊김 안내를 다듬었어요"
+    "quiet": true,
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-501.zip",
+    "sha256": "c3c47a615d45f7e4315e3ece964a89e48f20516b913d3a67187c121d03afbe08",
+    "sig": "14f51c4d444071a3aa94d0d3e0794ec9f9c89dd966f4535f71014be022480c72c1a34259a12f4638f4fe3031a2139c18ef53ad16b4792609b49ed17f862fa806",
+    "note": "아래 탭을 접고 펼 때 홈 버튼 위치가 흔들리던 것을 고쳤어요"
   },
   "support": {
     "toss": "",
