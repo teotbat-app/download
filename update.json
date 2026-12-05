@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.93.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.96.zip",
   "ota": {
-    "code": 495,
-    "version": "4.93",
+    "code": 496,
+    "version": "4.96",
     "min_app": 106,
-    "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-495.zip",
-    "sha256": "e2931390cf99f00ed8577faad578c926e62301ddb61bb4d052a7516cb05864cf",
-    "sig": "9fc54bca97e17afa6ce948f734c8d7118ff247bee1cd4f80596bb6b53b8c8b6d52c9c79a33d26d70424c949bcb7df64cc78dae0a866205927a0f1ef1c1f09601",
-    "note": ""
+    "quiet": false,
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-496.zip",
+    "sha256": "66d49118d8175f6c1bc5511c6979a0b9637f743aa5da0d4777f07962216165b3",
+    "sig": "e74ee8f5ddeb73f0500dde94489e66565e3fd5cf2924b93a1e5c2615bb9f8f4f1ab4391629ce9777971207d6383f25feb2587c0fc9c7c2c4b121db842a777d02",
+    "note": "속보에 경제와 상관없는 기사를 거르고, 출석 버튼을 고쳤어요"
   },
   "support": {
     "toss": "",
