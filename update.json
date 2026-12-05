@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.04.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.05.zip",
   "ota": {
-    "code": 504,
-    "version": "5.04",
+    "code": 505,
+    "version": "5.05",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-504.zip",
-    "sha256": "b1ea36a4fb4cd00e643eecb3ece24d7701fb843be7016f5b01d0e5129e96648e",
-    "sig": "59e43a123b7827766db0d602c0e9e91cab33be0016b7f003825b0be8e06a6e14118748a577d4403719b6f21d893660a5faed0ecf9e1d230cc3d140867f5faa0f",
-    "note": "탐색(개발중) 탭을 열었어요 · 더보기 첫 칸을 정리했어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-505.zip",
+    "sha256": "1bf27019fdac2501d51e998fbf18aafb5fcd89dedf80fb1087d323db11771a80",
+    "sig": "c0e36e3a0f1efa6ff101ac583e180dc569485c12fc2b4b5c69aaf5b37e02d4d3ba306f4aadf022bab34eb4c6f9d4832bba15d4f68e41dd1fed1f5026d151c30c",
+    "note": "폰에서 큰 창이 전체화면으로 열리고, AI 결과 창의 중복 안내를 뺐어요"
   },
   "support": {
     "toss": "",
