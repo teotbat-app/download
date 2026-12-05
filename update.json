@@ -8,14 +8,14 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.00.zip",
   "ota": {
-    "code": 501,
+    "code": 502,
     "version": "5.00",
     "min_app": 106,
     "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-501.zip",
-    "sha256": "c3c47a615d45f7e4315e3ece964a89e48f20516b913d3a67187c121d03afbe08",
-    "sig": "14f51c4d444071a3aa94d0d3e0794ec9f9c89dd966f4535f71014be022480c72c1a34259a12f4638f4fe3031a2139c18ef53ad16b4792609b49ed17f862fa806",
-    "note": "아래 탭을 접고 펼 때 홈 버튼 위치가 흔들리던 것을 고쳤어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-502.zip",
+    "sha256": "ddf859e337c41adcfe6d594a85fcfc9aa4ad9fb5332f7146ae00a5b96b88011d",
+    "sig": "4c55d44eda19accd5ba8173a0219a7d3592cf003ce9d8f50c658ba64cb3374d70477992229f2343287dfcb1d22dde16b24b72866380f82d5c1b92ef289fae80b",
+    "note": "게시판 글을 전체화면으로 보고, 댓글을 더 편하게 적을 수 있어요"
   },
   "support": {
     "toss": "",
