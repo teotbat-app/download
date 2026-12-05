@@ -13,8 +13,8 @@
     "min_app": 106,
     "quiet": false,
     "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-500.zip",
-    "sha256": "5470a1bab270eebf35b744d6e3c70728298906c9e4d0435184b2059c204357ff",
-    "sig": "990fc121922dd086a1c7649bfabd69a70c64ae084a789c544f1c5f2bb7469f80c23ea8e8a6f0769ea6379d43c8eec1b5d62efcbffce7bc88014b25b0d5df9d06",
+    "sha256": "143853b7c8ab507204df0941dbe85f39aa72009831e722776e7b76df9e362b77",
+    "sig": "939961042f691779f4eae99af820e1968b904497ac30a272af42ca2483cf3a8b83202d78fba0f89739c427b6659ae64efef0dba8289f060a599e80fc0920ba09",
     "note": "게시판 이름·퀀트 탭·인터넷 끊김 안내를 다듬었어요"
   },
   "support": {
