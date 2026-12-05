@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.96.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.97.zip",
   "ota": {
-    "code": 496,
-    "version": "4.96",
+    "code": 497,
+    "version": "4.97",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-496.zip",
-    "sha256": "66d49118d8175f6c1bc5511c6979a0b9637f743aa5da0d4777f07962216165b3",
-    "sig": "e74ee8f5ddeb73f0500dde94489e66565e3fd5cf2924b93a1e5c2615bb9f8f4f1ab4391629ce9777971207d6383f25feb2587c0fc9c7c2c4b121db842a777d02",
-    "note": "속보에 경제와 상관없는 기사를 거르고, 출석 버튼을 고쳤어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-497.zip",
+    "sha256": "553ec4bfa3f866c37a69d6ad425d3d42f5bb21ca20aabac945791f93af70f848",
+    "sig": "d9d738bb095b99859b0c41e853bc3aa1f4a2f82bc5f02f38e9c7b9f389dfa0067c52f9fc4c4b04486e76fe84381e1c0a818c2a4fc814064d78555d01600d3c03",
+    "note": "속보 거르개를 다듬고 뒤로가기를 정리했어요"
   },
   "support": {
     "toss": "",
