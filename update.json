@@ -8,14 +8,14 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.78.zip",
   "ota": {
-    "code": 478,
+    "code": 479,
     "version": "4.78",
     "min_app": 106,
-    "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-478.zip",
-    "sha256": "c04827691062c8f2c58ae1947955bb762f2fbac19ee59bd203adc268a337fbc7",
-    "sig": "2206c014e9532a12967e7b9b7705141ba8eb6d4d551ffb4779145183d83d3dcc7ab2e3039edadd6d54268fd3036a8482cfeef251ddbf3e0144c001729d612108",
-    "note": "화면을 조금 다듬었어요"
+    "quiet": true,
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-479.zip",
+    "sha256": "1f691d4947e675074a86872f52aab3f49d3862422df78bbfc8a28df75f906329",
+    "sig": "24f9cfd9bec037234d5d8ed5c338fa856ad0aa7bb174846fbf874d1e4a7f870be411f59fc815565bdc175d72d095ce258115866f34fb6880634d6a609394a209",
+    "note": ""
   },
   "support": {
     "toss": "",
