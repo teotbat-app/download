@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.92.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.93.zip",
   "ota": {
-    "code": 492,
-    "version": "4.92",
+    "code": 493,
+    "version": "4.93",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-492.zip",
-    "sha256": "4979f26bd84093d932a373b927aa44c2162b06a2a7b18998567298df5346d9e4",
-    "sig": "2170bfe1338689b9532847565f186958eb5e0d9d62fe14039be6bf76bbc28356067feac03a212f3d4fc1a2fa8fe4d68b399cf84a7cbfcd791748ae9803e09701",
-    "note": "계좌별 포트폴리오·위쪽 출석 버튼·포인트 등급이 생겼어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-493.zip",
+    "sha256": "13a2ae645608060a02adc94a5db63cbd94f9d63211c062000ffa7740e18e8e11",
+    "sig": "7a5486df3215ce1f1c43718cb4d138c81cb1642fc324f76726d098455bc85eab2eb9b33c85693856222b4c2d8c32fa3d74ce614f80adb82b582ef635b85f3c0d",
+    "note": "최근 바뀐 내용을 새 소식 창으로 알려 드려요"
   },
   "support": {
     "toss": "",
