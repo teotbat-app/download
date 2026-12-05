@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.03.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.04.zip",
   "ota": {
-    "code": 503,
-    "version": "5.03",
+    "code": 504,
+    "version": "5.04",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-503.zip",
-    "sha256": "295eff771c6eea4ec150c62375f23632d28524e5e24793a94420ea5fa96ad82c",
-    "sig": "65260f959654a9d10a6202fb7f02a6c7b48cbdcfcef612406d6d4270deb532505b54641513b0dc1660e18ceacb7c7b5c4c74a21d5a8358d3e351550d8c83890a",
-    "note": "탐색(beta) 탭 추가 · 게시판 글 전체화면 · 아래 탭 홈 버튼 고정"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-504.zip",
+    "sha256": "b1ea36a4fb4cd00e643eecb3ece24d7701fb843be7016f5b01d0e5129e96648e",
+    "sig": "59e43a123b7827766db0d602c0e9e91cab33be0016b7f003825b0be8e06a6e14118748a577d4403719b6f21d893660a5faed0ecf9e1d230cc3d140867f5faa0f",
+    "note": "탐색(개발중) 탭을 열었어요 · 더보기 첫 칸을 정리했어요"
   },
   "support": {
     "toss": "",
@@ -120,7 +120,7 @@
       ]
     },
     "explore": {
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
       ]
