@@ -8,14 +8,14 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.97.zip",
   "ota": {
-    "code": 497,
+    "code": 498,
     "version": "4.97",
     "min_app": 106,
-    "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-497.zip",
-    "sha256": "553ec4bfa3f866c37a69d6ad425d3d42f5bb21ca20aabac945791f93af70f848",
-    "sig": "d9d738bb095b99859b0c41e853bc3aa1f4a2f82bc5f02f38e9c7b9f389dfa0067c52f9fc4c4b04486e76fe84381e1c0a818c2a4fc814064d78555d01600d3c03",
-    "note": "속보 거르개를 다듬고 뒤로가기를 정리했어요"
+    "quiet": true,
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-498.zip",
+    "sha256": "f2218579a3d2ee91436d807ada3ac873ab43992216a3a344736ba7f1294d6acc",
+    "sig": "8830c4bbf41b1dae7a118758f23229a85e1bbb14a7eeae57eb82c90bc1344a634065ccffa5c6299f7a857eacc70aa9e13179c56b77fddc63fd178a8351c02d05",
+    "note": ""
   },
   "support": {
     "toss": "",
