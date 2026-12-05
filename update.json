@@ -8,13 +8,13 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.78.zip",
   "ota": {
-    "code": 481,
+    "code": 482,
     "version": "4.78",
     "min_app": 106,
     "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-481.zip",
-    "sha256": "937c0b184a5b49e8111ae7fb0b3d7ec87a1456fffe564f8e693bee00625e79fd",
-    "sig": "6ef69eac0a450473560cae0951a58458806360290ff32545c63180c4cdf915d98a20629f3d229f98cacf8d36cd4faa67a29c51edda4baf613a6f891eb6e50d09",
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-482.zip",
+    "sha256": "eb58a70fb48c53ec336fdbd73982a81644ef1d2e7759fd863dd4c278ae8ce474",
+    "sig": "b6c70eeb6c43b1912fd1bac06fb40beb81f213c3d48ee87f5876fe2f1302695cd4d7fc175f37d92b65ca911b54894563db8ddd12d6220aba0bbbd52185393304",
     "note": ""
   },
   "support": {
@@ -108,6 +108,12 @@
       ]
     },
     "accmove": {
+      "open": false,
+      "devices": [
+        "0E902BD3B4F8EF2E2E6B"
+      ]
+    },
+    "tabx": {
       "open": false,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
