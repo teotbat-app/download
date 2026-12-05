@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.74.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v4.78.zip",
   "ota": {
-    "code": 477,
-    "version": "4.74",
+    "code": 478,
+    "version": "4.78",
     "min_app": 106,
-    "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-477.zip",
-    "sha256": "6e9968afb4eada51dd467f6db6e59ee838de719cc5a3c9153051baedcef869e7",
-    "sig": "49d17b813fa93de85d15487428d5e3fff410436f1a88437fcd9c952de2ee650a5cc21bbf740c3f16fe2dae8f92c31581637d32e9d6cb20cca064392115bfb60e",
-    "note": ""
+    "quiet": false,
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-478.zip",
+    "sha256": "c04827691062c8f2c58ae1947955bb762f2fbac19ee59bd203adc268a337fbc7",
+    "sig": "2206c014e9532a12967e7b9b7705141ba8eb6d4d551ffb4779145183d83d3dcc7ab2e3039edadd6d54268fd3036a8482cfeef251ddbf3e0144c001729d612108",
+    "note": "화면을 조금 다듬었어요"
   },
   "support": {
     "toss": "",
@@ -100,6 +100,12 @@
         "0E902BD3B4F8EF2E2E6B"
       ],
       "title": "새 영상"
+    },
+    "rebal": {
+      "open": false,
+      "devices": [
+        "0E902BD3B4F8EF2E2E6B"
+      ]
     }
   }
 }
