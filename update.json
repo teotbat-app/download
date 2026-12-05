@@ -102,19 +102,19 @@
       "title": "새 영상"
     },
     "rebal": {
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
       ]
     },
     "accmove": {
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
       ]
     },
     "tabx": {
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
       ]
