@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.06.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.07.zip",
   "ota": {
-    "code": 506,
-    "version": "5.06",
+    "code": 507,
+    "version": "5.07",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-506.zip",
-    "sha256": "41f3bb09c3f4e9a254f9f1bf102b0ace4836e2475a97b2b6456c5440f5847d17",
-    "sig": "94c67b9484b391da07b49893e911ef53f3d67837ab0c61e73e813b833736a9f5e950fab0124d7b4decec6f23690b4c27a14508558f58bd17de121cb39b040a05",
-    "note": "새 소식을 한 장으로 다시 정리했고, PC·맥 왼쪽 메뉴에 탐색(개발중)을 넣었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-507.zip",
+    "sha256": "a460c9c863668d10a58ce41a9dfdccbfe9ace012c506a1f9a1809329ec175465",
+    "sig": "16eb8f93a2867462cc5cb89a3ea378e13016065e052429d10f5557ff343ae9edde7756d520082539c704458b94101d3783f978e57cf2cfbb98d23dd97677ca0c",
+    "note": "포트폴리오에서 목표 비중과 지금 비중을 나란히 볼 수 있어요 · 새 소식 안내를 다시 정리했어요"
   },
   "support": {
     "toss": "",
