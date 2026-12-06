@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.07.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.08.zip",
   "ota": {
-    "code": 507,
-    "version": "5.07",
+    "code": 508,
+    "version": "5.08",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-507.zip",
-    "sha256": "a460c9c863668d10a58ce41a9dfdccbfe9ace012c506a1f9a1809329ec175465",
-    "sig": "16eb8f93a2867462cc5cb89a3ea378e13016065e052429d10f5557ff343ae9edde7756d520082539c704458b94101d3783f978e57cf2cfbb98d23dd97677ca0c",
-    "note": "포트폴리오에서 목표 비중과 지금 비중을 나란히 볼 수 있어요 · 새 소식 안내를 다시 정리했어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-508.zip",
+    "sha256": "b41bfd0527ef0e8eeb5328022f0b39760d685a0cb5fae2dcca180462d1aaa431",
+    "sig": "929c9bb55c4b1b3f6d5422b7ae079a92efa3ad132bdfdc9391bff0c7de73aa300a4dc66684142ebce21035f2dcc7635e93738291a3c5cab2bef7ca99be41520f",
+    "note": "포트폴리오에서 목표 비중이 더 잘 보이고, 늘리기·줄이기 색이 구분돼요"
   },
   "support": {
     "toss": "",

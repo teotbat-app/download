@@ -9,8 +9,8 @@
 
 ## 윈도우 PC
 
-- 파일: `teotbat_pc_v5.07.zip`
-- 파일 지문 (SHA-256): `d6a6e3ff6434edca29855a95f87d37fac5a378d0eba25f1eba74423bb6377c7d`
+- 파일: `teotbat_pc_v5.08.zip`
+- 파일 지문 (SHA-256): `4c114f31f517e9abd5f97d95572c6d3f1ef718dd4d3cf12ff11b90645fb6573f`
 - 압축을 풀고 `설치하기.bat` 을 두 번 누르면 설치돼요.
 
 ## 맥 (시험판)
@@ -22,8 +22,8 @@
   ```
 
 - 맥 종류에 따라 다르게 보일 수 있어요. 설치나 실행이 안 되면 운영자에게 알려 주세요.
-- 파일로 받기: `teotbat_mac_v5.07.zip`
-- 파일 지문 (SHA-256): `dffe1ed8a58896119963486997fb0bc466e29b3fcf63d8129f9c33eb44a936ac`
+- 파일로 받기: `teotbat_mac_v5.08.zip`
+- 파일 지문 (SHA-256): `193663acdc7e993a3ad3b946fd35d194778544a505ec7ef4f77cd76d61f5cca8`
 
 ## 안드로이드 폰 — 이전 파일
 
