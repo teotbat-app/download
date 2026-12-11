@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.11.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.12.zip",
   "ota": {
-    "code": 511,
-    "version": "5.11",
+    "code": 512,
+    "version": "5.12",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-511.zip",
-    "sha256": "eef37f3f60eb2424e644c7e40db4e78aa9693faa9858bcecde4573f052056096",
-    "sig": "dda6b8f122898de08a8a92c2d1b62c48650fc90111e85c267aa6b13e92e63ed8969dcb3d2dfc3c879a1c9b9cc4c96d3c4c130fcad2043d9ded2eeaba81b1ac00",
-    "note": "새 기능(시장 급변 이유·경제 일정·텔레그램 속보)을 시험 중이에요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-512.zip",
+    "sha256": "9c0b202fe1afa5de252d0eb4eb44f9a7e06a5b098fc7b7e7fd29af9053313a00",
+    "sig": "9bbdfd1493607f5c7ee617ac76d8e003dddfdcefc22e62728bb99aa6a802dd5b7a08f4623daf2a7d24116964f8dc9d625a06bfae77b945598246434ee7e61a00",
+    "note": "텔레그램 글을 앱 안에서 더 길게 읽을 수 있어요"
   },
   "support": {
     "toss": "",
@@ -141,7 +141,6 @@
         "KiwoomResearch",
         "meritz_research",
         "sksresearch",
-        "darthacking",
         "corevalue",
         "FastStockNewsUSA",
         "kwusa"
