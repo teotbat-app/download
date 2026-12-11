@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.16.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.17.zip",
   "ota": {
-    "code": 516,
-    "version": "5.16",
+    "code": 517,
+    "version": "5.17",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-516.zip",
-    "sha256": "c763e7efcbb7b7c5c40b0d760de540cdcb1bf9bcafdf1529d6e5f2db53046a76",
-    "sig": "081cbcccd139681b854f9d73884c8a6157bf8dbefcc7b01aa747191e164b220c8466b0b3a515ef1fab096437ae0e15777fb71c53b37ffc42c658f46fd5345e05",
-    "note": "텔레그램 화면을 정리하고, 급변 이유에서 텔레그램 글을 더 폭넓게 살펴봐요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-517.zip",
+    "sha256": "1c29f2a613013e674703d84051a7114a1d9fe34f58988bb4c8b9045af4758c98",
+    "sig": "d2f552f6363cc1de43805750ad3073780640f72baa5b8db0eb05a4358108d70935bfe330abcabcc1780c6532113661e8b6913e9ed9abf0a94857dc57c02eaf03",
+    "note": "급변 이유 화면을 더 깔끔하게 정리했어요"
   },
   "support": {
     "toss": "",
