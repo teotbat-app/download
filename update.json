@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.20.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.21.zip",
   "ota": {
-    "code": 520,
-    "version": "5.20",
+    "code": 521,
+    "version": "5.21",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-520.zip",
-    "sha256": "c4b09d887478ea702d4363a19b4105d3c14d99ccfa7b5674358cb5d11a25b6bc",
-    "sig": "3a14a3a86903391508191ba4658ddc7d9509052faa6d30bc7aa9e4cf2172615d341b1994565ae697a625ed18432808377efccfe994afe677705c20083f34e003",
-    "note": "기본 화면을 흰 화면으로 되돌리고, 반딧불 밤 카드 색을 시작 화면의 초록으로 맞췄어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-521.zip",
+    "sha256": "557d15508ad7d3469309113781b5d91390fd3c8904fea3b711d34841e17d61d9",
+    "sig": "82cfad648666cab4d21c4a297efa0eab5eff0c275cfb11c8e360f1986dcfc95610bde5b32ab9fd386efa7cbc07b79efb7d68e689548695de2e084d4266547706",
+    "note": "화면 색을 다듬고 시작 애니메이션 깨짐을 고쳤어요"
   },
   "support": {
     "toss": "",
@@ -78,8 +78,8 @@
     "rules"
   ],
   "tb": {
-    "version": "1.9",
-    "latest": 109,
+    "version": "4.33",
+    "latest": 433,
     "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.33.apk",
     "notice": "바탕화면 아이콘이 새 모양(초록 그라데이션·새싹·금색 반딧불)으로 바뀌어요. 받은 파일을 눌러 설치하면 지금 정보는 그대로 유지돼요.",
     "require": false,
