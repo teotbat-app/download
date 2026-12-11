@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.19.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.20.zip",
   "ota": {
-    "code": 519,
-    "version": "5.19",
+    "code": 520,
+    "version": "5.20",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-519.zip",
-    "sha256": "835a72c987ffc7b0b481f7047b80ee60217fa31c2417bfea3a6860c2c2b54af1",
-    "sig": "3c321ed7d0030eccac7f938d4898bafb0b61b7f254f4c9bee619139fbfdac9d9cd99ed82a03ff5f5054746afacbebad3a506f9ab29b46543c7eba714cb04a70a",
-    "note": "새 기본 화면 '반딧불 밤'과 새 시작 애니메이션이 들어왔어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-520.zip",
+    "sha256": "c4b09d887478ea702d4363a19b4105d3c14d99ccfa7b5674358cb5d11a25b6bc",
+    "sig": "3a14a3a86903391508191ba4658ddc7d9509052faa6d30bc7aa9e4cf2172615d341b1994565ae697a625ed18432808377efccfe994afe677705c20083f34e003",
+    "note": "기본 화면을 흰 화면으로 되돌리고, 반딧불 밤 카드 색을 시작 화면의 초록으로 맞췄어요"
   },
   "support": {
     "toss": "",
