@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.13.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.14.zip",
   "ota": {
-    "code": 513,
-    "version": "5.13",
+    "code": 514,
+    "version": "5.14",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-513.zip",
-    "sha256": "5db2ad1998302cd914198e8874ab7d0fcb1dc8f4d350214cb7d171da610904fc",
-    "sig": "973b6fa7a49493966202c0b3ce49f5ea413c3ca96fef04dc08aafc9d2d8e40faee6447d3cc907c164bb3e370c68ee2fe331c3b8f50ea5b23148ece6693bfc006",
-    "note": "급변 이유 카드의 영어 뉴스 제목을 한글로 보여 줘요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-514.zip",
+    "sha256": "a62bb416836e3b73041154ae5025cb4edc1cc4d67680ab99fe82849b53da3071",
+    "sig": "d55a33708fd19984ec979747914b1567d5e33802a33161156ef65cd3c687ec40f73dbe82b79bb71d7d1f83610f63872d538dda756cf8e55c91a83b61ec6ca70b",
+    "note": "시장 급변 이유 카드와 마감 후 요약을 다듬었어요"
   },
   "support": {
     "toss": "",
