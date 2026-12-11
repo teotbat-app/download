@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.09.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.10.zip",
   "ota": {
-    "code": 509,
-    "version": "5.09",
+    "code": 510,
+    "version": "5.10",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-509.zip",
-    "sha256": "859c26da32bd4bd69e272a1db9882120375a5a6848edfe21f87e689cf4d92ea3",
-    "sig": "91493d2fc42f908bc7da104877576f1730041e3f8311ec640ac8a1aee1c4db4d715d1ffef2cd000ee960e4e8022e14deab5089d5c5365f8aa676b04837b87d00",
-    "note": "포트폴리오 줄이 실제 폰 폭에서도 같은 모양으로 보이도록 맞췄어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-510.zip",
+    "sha256": "7ab033ad6d015ebd64176c28c4c2b2ca19ffd36f2ef87b2fabeec38af668abfd",
+    "sig": "958e79fee34b6e5ed2c8a20a68e016d131be9e643c02eeb8c4f9a0685482f5d0a432adf98c97d271e0483d2b011ea53d15bc1999b1d57437aa25a0941e094d07",
+    "note": "이용 기간이 7일 이하로 남으면 홈 맨 위에 안내 띠가 떠요"
   },
   "support": {
     "toss": "",
