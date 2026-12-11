@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.10.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.11.zip",
   "ota": {
-    "code": 510,
-    "version": "5.10",
+    "code": 511,
+    "version": "5.11",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-510.zip",
-    "sha256": "7ab033ad6d015ebd64176c28c4c2b2ca19ffd36f2ef87b2fabeec38af668abfd",
-    "sig": "958e79fee34b6e5ed2c8a20a68e016d131be9e643c02eeb8c4f9a0685482f5d0a432adf98c97d271e0483d2b011ea53d15bc1999b1d57437aa25a0941e094d07",
-    "note": "이용 기간이 7일 이하로 남으면 홈 맨 위에 안내 띠가 떠요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-511.zip",
+    "sha256": "eef37f3f60eb2424e644c7e40db4e78aa9693faa9858bcecde4573f052056096",
+    "sig": "dda6b8f122898de08a8a92c2d1b62c48650fc90111e85c267aa6b13e92e63ed8969dcb3d2dfc3c879a1c9b9cc4c96d3c4c130fcad2043d9ded2eeaba81b1ac00",
+    "note": "새 기능(시장 급변 이유·경제 일정·텔레그램 속보)을 시험 중이에요"
   },
   "support": {
     "toss": "",
@@ -123,6 +123,21 @@
       "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
+      ]
+    },
+    "mwhy": {
+      "open": false,
+      "devices": [
+        "0E902BD3B4F8EF2E2E6B"
+      ]
+    },
+    "tg": {
+      "open": false,
+      "devices": [
+        "0E902BD3B4F8EF2E2E6B"
+      ],
+      "channels": [
+        "ym_research"
       ]
     }
   }
