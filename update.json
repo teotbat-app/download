@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.12.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.13.zip",
   "ota": {
-    "code": 512,
-    "version": "5.12",
+    "code": 513,
+    "version": "5.13",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-512.zip",
-    "sha256": "9c0b202fe1afa5de252d0eb4eb44f9a7e06a5b098fc7b7e7fd29af9053313a00",
-    "sig": "9bbdfd1493607f5c7ee617ac76d8e003dddfdcefc22e62728bb99aa6a802dd5b7a08f4623daf2a7d24116964f8dc9d625a06bfae77b945598246434ee7e61a00",
-    "note": "텔레그램 글을 앱 안에서 더 길게 읽을 수 있어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-513.zip",
+    "sha256": "5db2ad1998302cd914198e8874ab7d0fcb1dc8f4d350214cb7d171da610904fc",
+    "sig": "973b6fa7a49493966202c0b3ce49f5ea413c3ca96fef04dc08aafc9d2d8e40faee6447d3cc907c164bb3e370c68ee2fe331c3b8f50ea5b23148ece6693bfc006",
+    "note": "급변 이유 카드의 영어 뉴스 제목을 한글로 보여 줘요"
   },
   "support": {
     "toss": "",
