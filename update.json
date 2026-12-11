@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.15.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.16.zip",
   "ota": {
-    "code": 515,
-    "version": "5.15",
+    "code": 516,
+    "version": "5.16",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-515.zip",
-    "sha256": "5820fa16203ce1e24b1c90a65cd29dc9f57fdbc9e92979ca211bf190eb330956",
-    "sig": "5f1d3f75e08a71537d50ecc8b29786f680f8a53c2097641666f52c79d351bc2980ac432b6591b2fe109d5230f1ed03bba5dd2f3550deac9376726e786cdb6406",
-    "note": "급변 이유에서 1·2·4시간 기간을 골라 볼 수 있어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-516.zip",
+    "sha256": "c763e7efcbb7b7c5c40b0d760de540cdcb1bf9bcafdf1529d6e5f2db53046a76",
+    "sig": "081cbcccd139681b854f9d73884c8a6157bf8dbefcc7b01aa747191e164b220c8466b0b3a515ef1fab096437ae0e15777fb71c53b37ffc42c658f46fd5345e05",
+    "note": "텔레그램 화면을 정리하고, 급변 이유에서 텔레그램 글을 더 폭넓게 살펴봐요"
   },
   "support": {
     "toss": "",
