@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.14.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.15.zip",
   "ota": {
-    "code": 514,
-    "version": "5.14",
+    "code": 515,
+    "version": "5.15",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-514.zip",
-    "sha256": "a62bb416836e3b73041154ae5025cb4edc1cc4d67680ab99fe82849b53da3071",
-    "sig": "d55a33708fd19984ec979747914b1567d5e33802a33161156ef65cd3c687ec40f73dbe82b79bb71d7d1f83610f63872d538dda756cf8e55c91a83b61ec6ca70b",
-    "note": "시장 급변 이유 카드와 마감 후 요약을 다듬었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-515.zip",
+    "sha256": "5820fa16203ce1e24b1c90a65cd29dc9f57fdbc9e92979ca211bf190eb330956",
+    "sig": "5f1d3f75e08a71537d50ecc8b29786f680f8a53c2097641666f52c79d351bc2980ac432b6591b2fe109d5230f1ed03bba5dd2f3550deac9376726e786cdb6406",
+    "note": "급변 이유에서 1·2·4시간 기간을 골라 볼 수 있어요"
   },
   "support": {
     "toss": "",
