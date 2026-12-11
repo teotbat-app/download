@@ -4,13 +4,13 @@
 
 ## 안드로이드 폰 — 최신 설치 파일
 
-- 파일: `teotbat_v4.32.apk`
-- 파일 지문 (SHA-256): `0b40e9217bd26eb93b75f4482e286f75cf03e80ff3c2d4fa9e59d5bd26bafd23`
+- 파일: `teotbat_v4.33.apk`
+- 파일 지문 (SHA-256): `b422b49b3026decf7386d74a758c014e29a7d51356f6857f280205f8691af803`
 
 ## 윈도우 PC
 
-- 파일: `teotbat_pc_v5.18.zip`
-- 파일 지문 (SHA-256): `f526223b978b5d79dbdbd7e0bbe77e545f44073f1c460fa0dccfdf061e0382a0`
+- 파일: `teotbat_pc_v5.19.zip`
+- 파일 지문 (SHA-256): `34d5be0946c8825e3776bb2c19fed7b605e11d335471192a94dc8d50eb0278a8`
 - 압축을 풀고 `설치하기.bat` 을 두 번 누르면 설치돼요.
 
 ## 맥 (시험판)
@@ -22,8 +22,8 @@
   ```
 
 - 맥 종류에 따라 다르게 보일 수 있어요. 설치나 실행이 안 되면 운영자에게 알려 주세요.
-- 파일로 받기: `teotbat_mac_v5.18.zip`
-- 파일 지문 (SHA-256): `a3aa1a1713b5fa861136128a74faeb56ab929cc5debd5756eec9a987911246fe`
+- 파일로 받기: `teotbat_mac_v5.19.zip`
+- 파일 지문 (SHA-256): `cfab61770ee4d93ab4edeabf39645962d185add98a73046995dbf3ad4e131d05`
 
 ## 안드로이드 폰 — 이전 파일
 

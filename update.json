@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.18.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.19.zip",
   "ota": {
-    "code": 518,
-    "version": "5.18",
+    "code": 519,
+    "version": "5.19",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-518.zip",
-    "sha256": "98051dab0fed9434f71da8b14e1514e0e4604da63db226a774dad18a6df37eb1",
-    "sig": "d2ccc0d1b8623a7c86951fa6bf003a11ac27ceeace60cac0ab50faa6d362342f269d0129c187126ce691cdf8d13705882e5ac6d11234694f22d64e7cd4d52400",
-    "note": "새 시작 애니메이션과 더 깔끔해진 화면, 곧 열릴 기능 안내를 담았어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-519.zip",
+    "sha256": "835a72c987ffc7b0b481f7047b80ee60217fa31c2417bfea3a6860c2c2b54af1",
+    "sig": "3c321ed7d0030eccac7f938d4898bafb0b61b7f254f4c9bee619139fbfdac9d9cd99ed82a03ff5f5054746afacbebad3a506f9ab29b46543c7eba714cb04a70a",
+    "note": "새 기본 화면 '반딧불 밤'과 새 시작 애니메이션이 들어왔어요"
   },
   "support": {
     "toss": "",
@@ -78,10 +78,10 @@
     "rules"
   ],
   "tb": {
-    "version": "1.8",
-    "latest": 108,
-    "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
-    "notice": "",
+    "version": "1.9",
+    "latest": 109,
+    "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.33.apk",
+    "notice": "바탕화면 아이콘이 새 모양(초록 그라데이션·새싹·금색 반딧불)으로 바뀌어요. 받은 파일을 눌러 설치하면 지금 정보는 그대로 유지돼요.",
     "require": false,
     "contact": "https://open.kakao.com/o/srbj9ZWi",
     "contact_label": "운영자 1:1 오픈채팅 열기",
