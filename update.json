@@ -137,7 +137,12 @@
         "0E902BD3B4F8EF2E2E6B"
       ],
       "channels": [
-        "ym_research"
+        "ym_research",
+        "KiwoomResearch",
+        "meritz_research",
+        "sksresearch",
+        "darthacking",
+        "corevalue"
       ]
     }
   }
