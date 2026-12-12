@@ -6,15 +6,15 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.38.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.39.zip",
   "ota": {
-    "code": 538,
-    "version": "5.38",
+    "code": 539,
+    "version": "5.39",
     "min_app": 106,
     "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-538.zip",
-    "sha256": "03865310f22b3d442c556814256216e7665ad69acb1a2bafddcd016ded713574",
-    "sig": "5dfdfcbdd5a8a305f68c67b09f7fb86be90e9dfa51741354e1c58fb0d983a85bba9b0f53a259bbe0e16bc1be1a5c08eabc9206937de0605b480b3e8863ccf406",
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-539.zip",
+    "sha256": "697b5c651c65fead722972baacc4083c7419a91c5e885bb1b62b578ef38794fb",
+    "sig": "08d3270c3e485894bba9f873bc4cb893b00ad1067f85f6bfab687ef62dd06bc815caa4a4d2f5ee1c10966b2b8a6c90ff908b0b71f06d2c2aef81fa111da3a506",
     "note": ""
   },
   "support": {
