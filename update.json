@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.23.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.24.zip",
   "ota": {
-    "code": 523,
-    "version": "5.23",
+    "code": 524,
+    "version": "5.24",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-523.zip",
-    "sha256": "476d265067dda8698979f55a6c499812e28225a42473e1db1a1dc133ef1e9116",
-    "sig": "a9ce6e0010d5c1598881228506c4a1096899aeddadf9586f3432da85d9aab2d60a8f8f899c319841cb00acbd399df844306b69eff89853b9aaf53c52ab9bfc0a",
-    "note": "시작 애니메이션 아이콘을 안정적으로 바꾸고, 새 앱 설치 안내를 필수로 했어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-524.zip",
+    "sha256": "76f0644c155bbd377a993a5cadf9ee3780e3fa49a5a6ea815a755440610b21ae",
+    "sig": "bb296faa6e87e0b782c8a13bb7827d4a6e3ba8dcc482007d9f4128bf0197602b801cc83f9d129ac5c164ab77fb8444c117ae751a5e3664c0185d8e9655bcc10d",
+    "note": "시작 애니메이션을 더 가볍게 다시 만들었어요"
   },
   "support": {
     "toss": "",
