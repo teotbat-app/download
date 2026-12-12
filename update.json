@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.21.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.22.zip",
   "ota": {
-    "code": 521,
-    "version": "5.21",
+    "code": 522,
+    "version": "5.22",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-521.zip",
-    "sha256": "557d15508ad7d3469309113781b5d91390fd3c8904fea3b711d34841e17d61d9",
-    "sig": "82cfad648666cab4d21c4a297efa0eab5eff0c275cfb11c8e360f1986dcfc95610bde5b32ab9fd386efa7cbc07b79efb7d68e689548695de2e084d4266547706",
-    "note": "화면 색을 다듬고 시작 애니메이션 깨짐을 고쳤어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-522.zip",
+    "sha256": "07f91a507c60ceec5c3aa435d615805ba135080ba12ed583ded58693fb3d54ef",
+    "sig": "f46a7271863ebad9f73c01acdae1d07e81ca57db605670ba84b2300fb8d021308bcd53c1b598bb684a70b131ea43d3820956e52c856ada4002df2c7f4359a309",
+    "note": "시작 애니메이션 끊김을 고치고 화면 색을 본래대로 되돌렸어요"
   },
   "support": {
     "toss": "",
