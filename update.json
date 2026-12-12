@@ -6,7 +6,7 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.22.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.23.zip",
   "ota": {
     "code": 523,
     "version": "5.23",
@@ -82,7 +82,7 @@
     "latest": 433,
     "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.33.apk",
     "notice": "바탕화면 아이콘이 새 모양(초록 그라데이션·새싹·금색 반딧불)으로 바뀌어요. 받은 파일을 눌러 설치하면 지금 정보는 그대로 유지돼요.",
-    "require": false,
+    "require": true,
     "contact": "https://open.kakao.com/o/srbj9ZWi",
     "contact_label": "운영자 1:1 오픈채팅 열기",
     "links": [
