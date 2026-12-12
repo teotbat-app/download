@@ -8,14 +8,14 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.22.zip",
   "ota": {
-    "code": 522,
-    "version": "5.22",
+    "code": 523,
+    "version": "5.23",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-522.zip",
-    "sha256": "07f91a507c60ceec5c3aa435d615805ba135080ba12ed583ded58693fb3d54ef",
-    "sig": "f46a7271863ebad9f73c01acdae1d07e81ca57db605670ba84b2300fb8d021308bcd53c1b598bb684a70b131ea43d3820956e52c856ada4002df2c7f4359a309",
-    "note": "시작 애니메이션 끊김을 고치고 화면 색을 본래대로 되돌렸어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-523.zip",
+    "sha256": "476d265067dda8698979f55a6c499812e28225a42473e1db1a1dc133ef1e9116",
+    "sig": "a9ce6e0010d5c1598881228506c4a1096899aeddadf9586f3432da85d9aab2d60a8f8f899c319841cb00acbd399df844306b69eff89853b9aaf53c52ab9bfc0a",
+    "note": "시작 애니메이션 아이콘을 안정적으로 바꾸고, 새 앱 설치 안내를 필수로 했어요"
   },
   "support": {
     "toss": "",
