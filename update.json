@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.27.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.28.zip",
   "ota": {
-    "code": 527,
-    "version": "5.27",
+    "code": 528,
+    "version": "5.28",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-527.zip",
-    "sha256": "4b82f53b879817e089a18f873c68576423451bb68b5ac3092e8b585a148f1c18",
-    "sig": "de5065126f4fbf632ab2453b89a15af0229820f3689cb6ea0ba1521dd12f717425aa6036ba3d2ed3c0022a66ad86e0ffcf8d4b31de26ca28f5db34af40f49303",
-    "note": "시작 애니메이션을 더 부드럽게 다듬었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-528.zip",
+    "sha256": "bdf143c4f5cfa026c1d5e2352c05f2adbf2565e7e7046e95e1d3a467617483e6",
+    "sig": "3ae3a1c4d103767b276231c18fe346f279768f0b92012835c927a5d6db9c4715e9f2ae2276268c993f784cfc144fe1e63279610b6da742ca48321cdfc692500f",
+    "note": "시작 애니메이션 깨지던 부분을 고쳤어요"
   },
   "support": {
     "toss": "",
