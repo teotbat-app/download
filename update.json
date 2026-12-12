@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.29.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.30.zip",
   "ota": {
-    "code": 529,
-    "version": "5.29",
+    "code": 530,
+    "version": "5.30",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-529.zip",
-    "sha256": "3de9892bffd29e830ae3bd79770e7a840ace36fcc72550fb4ee561d6c22368ca",
-    "sig": "01355441cb685d252e14f5d06df4e25b6499c83a46926063ad54cb562fb7cfa3b232153fb37a0b647855ea6158cf5959ca3dad2ea5d92a69f6385bdb53c81b03",
-    "note": "시작 애니메이션이 끝까지 보이게 고쳤어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-530.zip",
+    "sha256": "dfc5f82514800e118e700b7762951c10f1d723d34f30c2f3a99fe39631ffd1ab",
+    "sig": "3e4f8cb435b281439793d36c5f09ffd6b036177e7f6e2cdbbdcfe2294589ffb60390f9291dfb7b56b920dbe0b7bceb6201eaf4dd2c1bf8ebd1194a52e6741f0a",
+    "note": "접속 신호를 1시간마다 보내도록 바꿨어요"
   },
   "support": {
     "toss": "",
