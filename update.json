@@ -11,11 +11,11 @@
     "code": 530,
     "version": "5.30",
     "min_app": 106,
-    "quiet": false,
+    "quiet": true,
     "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-530.zip",
     "sha256": "dfc5f82514800e118e700b7762951c10f1d723d34f30c2f3a99fe39631ffd1ab",
     "sig": "3e4f8cb435b281439793d36c5f09ffd6b036177e7f6e2cdbbdcfe2294589ffb60390f9291dfb7b56b920dbe0b7bceb6201eaf4dd2c1bf8ebd1194a52e6741f0a",
-    "note": "접속 신호를 1시간마다 보내도록 바꿨어요"
+    "note": ""
   },
   "support": {
     "toss": "",
