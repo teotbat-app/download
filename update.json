@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.24.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.25.zip",
   "ota": {
-    "code": 524,
-    "version": "5.24",
+    "code": 525,
+    "version": "5.25",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-524.zip",
-    "sha256": "76f0644c155bbd377a993a5cadf9ee3780e3fa49a5a6ea815a755440610b21ae",
-    "sig": "bb296faa6e87e0b782c8a13bb7827d4a6e3ba8dcc482007d9f4128bf0197602b801cc83f9d129ac5c164ab77fb8444c117ae751a5e3664c0185d8e9655bcc10d",
-    "note": "시작 애니메이션을 더 가볍게 다시 만들었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-525.zip",
+    "sha256": "e63ce71f0d1fa805c9d741dcb0d09c87a1baee3a72b785cf721c685d3caa781c",
+    "sig": "ea86c583358b33e05c332e3999a752512461f1232bcfafe7363b119cf855c5bca79d0fd864622714a20c236fd7f1dd46eefd88629cf8551a30ba42bd45cbd30e",
+    "note": "급변 이유·경제 일정·텔레그램을 모두에게 열었어요"
   },
   "support": {
     "toss": "",
@@ -126,13 +126,13 @@
       ]
     },
     "mwhy": {
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
       ]
     },
     "tg": {
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B"
       ],
