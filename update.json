@@ -6,16 +6,16 @@
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
-  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.26.zip",
+  "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.27.zip",
   "ota": {
-    "code": 526,
-    "version": "5.26",
+    "code": 527,
+    "version": "5.27",
     "min_app": 106,
     "quiet": false,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-526.zip",
-    "sha256": "c6b7476f5995049a2742f84fcbb843db627e282bbdf603e29050f50d9395ff1a",
-    "sig": "66d2b7ca18ba31589bdc5b9449c030ed156a0a787c1437db6ec5f0749797bec5eb2ec02afc7c631b67ce7112dfe6a42f10556d8226eee5b810b4d6638b456a06",
-    "note": "시작 애니메이션에 차트가 오르고 싹이 트이는 모션을 넣었어요"
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-527.zip",
+    "sha256": "4b82f53b879817e089a18f873c68576423451bb68b5ac3092e8b585a148f1c18",
+    "sig": "de5065126f4fbf632ab2453b89a15af0229820f3689cb6ea0ba1521dd12f717425aa6036ba3d2ed3c0022a66ad86e0ffcf8d4b31de26ca28f5db34af40f49303",
+    "note": "시작 애니메이션을 더 부드럽게 다듬었어요"
   },
   "support": {
     "toss": "",
