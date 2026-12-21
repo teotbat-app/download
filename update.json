@@ -1,20 +1,20 @@
 {
   "version": "1.8",
   "latest": 108,
-  "enabled": false,
+  "enabled": true,
   "require": false,
   "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.32.apk",
   "notice": "",
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.39.zip",
   "ota": {
-    "code": 552,
-    "version": "5.52",
+    "code": 553,
+    "version": "5.53",
     "min_app": 106,
     "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-552.zip",
-    "sha256": "69e57a50dcadcada0f2f8a79fba225869e7deff305d3fbc4815f853f0b0c915d",
-    "sig": "c51211a29b90ea1ad846efa97d6b01e58fbc35d302f1d2e41146c9b877f2b4ab9bd9c72496b758ed3b624a7b69d18a0604048c1240657fac35c84946007cd905",
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-553.zip",
+    "sha256": "e17bc5d34cddc3e4c523158a2af2935de7f16384c8a9a40a7e2a9272ed5de252",
+    "sig": "db05c017626469b948dfac7cf5a364b9df4413b22dfe26d48058e162de9d28976db11ec523ffc998d8a6f4fe87a9e24398a295f3b83e068220f0e71b42dd1d02",
     "note": ""
   },
   "support": {
@@ -81,7 +81,7 @@
     "version": "4.33",
     "latest": 433,
     "apk": "https://github.com/teotbat-app/download/raw/main/teotbat_v4.33.apk",
-    "notice": "앱 업데이트 때문에 잠시 사용을 멈췄어요.\n준비가 끝나면 다시 열어 드릴게요. 조금만 기다려 주세요 🌱",
+    "notice": "바탕화면 아이콘이 새 모양(초록 그라데이션·새싹·금색 반딧불)으로 바뀌어요. 받은 파일을 눌러 설치하면 지금 정보는 그대로 유지돼요.",
     "require": true,
     "contact": "https://open.kakao.com/o/srbj9ZWi",
     "contact_label": "운영자 1:1 오픈채팅 열기",
@@ -120,7 +120,7 @@
       ]
     },
     "explore": {
-      "open": false,
+      "open": true,
       "devices": [
         "0E902BD3B4F8EF2E2E6B",
         "FD4F35ED4A4FBB7A5F1D"
