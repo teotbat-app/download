@@ -8,13 +8,13 @@
   "grace_days": 7,
   "pc": "https://github.com/teotbat-app/download/raw/main/teotbat_pc_v5.39.zip",
   "ota": {
-    "code": 556,
-    "version": "5.56",
+    "code": 557,
+    "version": "5.57",
     "min_app": 106,
     "quiet": true,
-    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-556.zip",
-    "sha256": "7d27125e0b26b8bee8eeaa3a09ad1327970360af202389c305c4262f9eebee73",
-    "sig": "9c8cbab6c226068887f7801395a7035e2f3160b75cc54d9b2f18da4f77c01942d7e04414debe4b78529a3e70f9cffb10305a1017c7d7eacc3c35effa453b390c",
+    "url": "https://raw.githubusercontent.com/teotbat-app/download/main/ota/bundle-557.zip",
+    "sha256": "706e04d07e0c934532ade6d504a1a8952089fb10f947fb0dbf9fa25ab87266a7",
+    "sig": "1f4a90fa7373aec90cbce5f7dd797fec721b1f1e448abe21ce995ff026f83009898579d538b588c0e32706407ae4b53083a3b4566fe0acbbc8370278d9ed2f04",
     "note": ""
   },
   "support": {
